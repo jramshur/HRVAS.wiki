@@ -4,8 +4,8 @@
 * [Quick Start Guide][quickstart]
 * [Misc. Info][misc]
 * [HRV Analysis & Preprocessing][home]
-* [Home][home]
-* [Home][home]
+  * [Home][home]
+   * [Home][home]
 
 
 [home]: https://github.com/myproject/wiki/Home
