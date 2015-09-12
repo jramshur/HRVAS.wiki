@@ -2,9 +2,8 @@
 * [Home][home]
 * [Installation][install]
 * [Quick Start Guide][quickstart]
-* [Misc. Info][home]
+* [Misc. Info][misc]
 * [HRV Analysis & Preprocessing][home]
-** [test][]
 * [Home][home]
 * [Home][home]
 
