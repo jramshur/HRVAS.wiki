@@ -15,6 +15,7 @@
 [home]: https://github.com/myproject/wiki/Home
 [install]: https://github.com/myproject/wiki/Technical-documentation
 [quickstart]: https://github.com/myproject/wiki/User-manual
+[misc]: https://github.com/myproject/wiki/Home
 [analysis]: https://github.com/myproject/wiki/Home
 [ibi]: https://github.com/myproject/wiki/Home
 [pre]: https://github.com/myproject/wiki/Home
