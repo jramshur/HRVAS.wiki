@@ -2,4 +2,4 @@ Welcome to the HRVAS wiki!
 
 # test
 
-![](images/TF-Waterfall.png)
+![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/ecg.png)
