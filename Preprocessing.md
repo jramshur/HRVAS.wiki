@@ -20,9 +20,9 @@ Equation 2.2
 
 Four correction techniques are described to replace ectopic intervals found during the detection process. The first technique is to simply remove any ectopic intervals found. Simple ectopic interval removal has been shown to be as effective as other replacement methods [11]. Another method replaces any ectopic interval with the mean value of w neighboring IBI intervals centered on the ectopic interval using Equation(2.3) . Similarly, the median method replaces ectopic intervals with the median value of w neighboring IBI intervals centered on the ectopic interval using Equation (2.4) [5]. Lastly, cubic spline replacement replaces ectopic intervals using cubic spline interpolation.
 
-Equation: (2.3) ![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/equations/eq_2_3.png)
+Equation: (2.3) ![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/equations/eq2_3.png)
 
-Equation (2.4) ![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/equations/eq_2_4.png)
+Equation (2.4) ![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/equations/eq2_4.png)
 
 ## IBI Detrending
 
@@ -42,12 +42,11 @@ Detrending using wavelet packets works similar to the detrending method based on
 
 ### D. Smoothing Priors
 
-The final detrending method to be discussed is the smoothing priors approach [15, 16].  In the smoothing priors approach a N-1 long, an equally sampled IBI time series is represented as the combination of  stationary and trend components,  . This method computes a stationary signal from the original. The estimated stationary component is written as
+The final detrending method to be discussed is the smoothing priors approach [15, 16].  In the smoothing priors approach a N-1 long, an equally sampled IBI time series is represented as the combination of stationary and trend components, z=z<sub>stationary</sub> + z<sub>trend</sub> . This method computes a stationary signal from the original. The estimated stationary component is written as
 	 	
-![equation](http://www.sciweavers.org/tex2img.php?eq=a%3D%20%20%5Clim_%7Ba%20%5Crightarrow%20b%7D%20&bc=White&fc=Black&im=png&fs=12&ff=arev&edit=0)
+Equation (2.4) ![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/equations/eq2_5.png)
 
-
-where  is the observation matrix. For simplification, an identity matrix is used in place of the observation matrix  .   represents the estimate of the regression parameters with   as the regularization parameter and   is the second order difference matrix.
+where **H**E**R**<sup>(N-1)xM</sup> is the observation matrix. For simplification, an identity matrix is used in place of the observation matrix **H**. **theta**<sub>lambda</sub> represents the estimate of the regression parameters with *lambda* as the regularization parameter and **eqn** is the second order difference matrix.
 
 ### E. IBI Resampling
 
@@ -56,8 +55,10 @@ In addition to most Fourier based power spectrum estimates (see Chapter 2.4) req
 ----
 
 ### Page Todo
-- update image numbers and cross-refs
+- update image numbers and their refs
 - update lit references
+- Fix all equations
+- Add cross refs to other pages
 
 Equations in Github links
 
