@@ -14,7 +14,9 @@ Below are instructions for the two installation types available for HRVAS. Type 
 1. Install the MATLAB Compiler Runtime (MCR). Download and run MCRInstaller.exe. MCR is needed to allow HRVAS to run outside of the MATLAB environment.
 2.  Unzip the HRVAS_v1.0.1.zip package. Run HRVAS.exe to open the user interface.
 
-## Type 2: MATLAB Source Code
+
+
+## MATLAB Toolbox Dependencies:
 
 Below are a list of dependencies that must be present and/or installed before using HRVAS.
 
@@ -26,6 +28,7 @@ Below are a list of dependencies that must be present and/or installed before us
 
 - MATLAB Signal Processing Toolbox (needed for frequency analysis)
 - MATLAB Wavelet Toolbox (OPTIONAL, needed IF using wavelet filtering)
+- Curve fitting Toolbox (only needed if using the "smooth" function for detrending)
 
 **File Dependencies:** other files needed to run HRVAS
 
