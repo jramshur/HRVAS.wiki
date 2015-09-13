@@ -4,24 +4,25 @@ Preprocessing of IBI time series data is frequently required before HRV analysis
 
 IBI time series also contain slowly varying trends that are generally assumed to be inherent to most biological signals including IBI. Some HRV analysis methods assume that IBI signals are stationary or absent of low frequency trends. Specifically, power spectrum estimations based on Fourier transform require that the random variable of interest be wide sense stationary (the mean does not change with time) [7]. To alleviate any non-stationarities within IBI time series, detrending is often used before HRV analysis [6, 8, 9]. In addition to stationarity, these methods require evenly sampled IBI, which is inherently not the case for IBI signals. Figure 2.2 illustrates an IBI time series before and after removing both ectopic intervals and low frequency trend.
 
-![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/ecg.png)
+![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/ibi.png)
  
-Figure 2.2 – IBI signal before and after detrending and ectopic interval removal.
-IBI time series from healthy human.
+  Figure 2.2 – IBI signal before and after detrending and ectopic interval removal. IBI time series from healthy human.
 
 ## Ectopic Interval Detection
 
 Before ectopic intervals can be corrected they must first be detected or marked. Here three detection techniques are discussed. Although the term filter is used in this section, no change to the original IBI occurs during ectopic interval detection. The percentage filter locates intervals that change by more than a user defined percentage (often 20%) from the previous interval [10]. This method locates any sudden or abrupt IBI changes. Another method used to detect ectopic intervals is the standard deviation filter which marks outliers as being intervals that lie beyond the overall mean IBI by a user defined value of standard deviations (often 3 SD) [10]. Lastly, the median filter acts as an impulse rejection filter with threshold to delineate ectopic intervals [5]. The median filter of a random variable x of length N using a threshold of τ is given by 
 
-EQUATIONS 2.2
+Equation 2.2
+
+![equation](http://www.sciweavers.org/tex2img.php?eq=D%28n%29%20%3D%20%5Cfrac%7B%7Cx%28n%29-med%28x%29%7C%7D%7B1.483%20%5Ccdot%20med%28%7Cx%28n%29-med%28x%29%7C%29%7D%20%5Crightarrow%20%20%0Aif%20D%28n%29%20%3E%3D%20%5Ctau%2C%20then%20%5C%20not%20%5C%20ectopic%3B%20%5C%20else%20%5C%20ectopic%7D&bc=White&fc=Black&im=png&fs=12&ff=arev&edit=0)
 
 ## Ectopic Interval Correction
 
 Four correction techniques are described to replace ectopic intervals found during the detection process. The first technique is to simply remove any ectopic intervals found. Simple ectopic interval removal has been shown to be as effective as other replacement methods [11]. Another method replaces any ectopic interval with the mean value of w neighboring IBI intervals centered on the ectopic interval using Equation(2.3) . Similarly, the median method replaces ectopic intervals with the median value of w neighboring IBI intervals centered on the ectopic interval using Equation (2.4) [5]. Lastly, cubic spline replacement replaces ectopic intervals using cubic spline interpolation.
 
-Equation: (2.3)
+Equation: (2.3) ![](http://www.sciweavers.org/tex2img.php?eq=ibi%27%28n%29%20%3D%20mean%28ibi%28n%2Bm%29%29%5C%20%2C%20%5C%20where%20%5C%20%7Cm%7C%20%5Cleq%20%20%5Cfrac%7Bw-1%7D%7B2%7D%20&bc=White&fc=Black&im=png&fs=12&ff=arev&edit=0)
 
-Equation (2.4)
+Equation (2.4) ![](http://www.sciweavers.org/tex2img.php?eq=ibi%27%28n%29%20%3D%20med%28ibi%28n%2Bm%29%29%5C%20%2C%20%5C%20where%20%5C%20%7Cm%7C%20%5Cleq%20%20%5Cfrac%7Bw-1%7D%7B2%7D%20&bc=White&fc=Black&im=png&fs=12&ff=arev&edit=0)
 
 ## IBI Detrending
 
@@ -51,3 +52,15 @@ where  is the observation matrix. For simplification, an identity matrix is used
 ### E. IBI Resampling
 
 In addition to most Fourier based power spectrum estimates (see Chapter 2.4) requiring signal stationarity; they also require time series that are regularly sampled in time. Spectrum estimates taken from irregularly time sampled signals can introduce additional harmonics into the power spectrum [17]. For this reason, IBI time series must be resampled prior to some power spectrum estimates. Commonly used resampling schemes are cubic spline and linear interpolation [18].
+
+----
+
+### Page Todo
+- update image numbers and cross-refs
+- update lit references
+
+Equations in Github links
+
+- [http://atomurl.net/math/](http://atomurl.net/math/)
+- [http://www.sciweavers.org/free-online-latex-equation-editor](http://www.sciweavers.org/free-online-latex-equation-editor)
+- [http://stackoverflow.com/questions/11256433/how-to-show-math-equations-in-general-githubs-markdownnot-githubs-blog](http://stackoverflow.com/questions/11256433/how-to-show-math-equations-in-general-githubs-markdownnot-githubs-blog)
