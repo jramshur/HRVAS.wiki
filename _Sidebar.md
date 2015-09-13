@@ -3,6 +3,7 @@
 * [Installation][install]
 * [Quick Start Guide][quickstart]
 * [Misc. Info][misc]
+* [Batch Processing][batch]
 * [HRV Analysis & Preprocessing][analysis]
   * [IBI Extraction][ibi]
   * [Preprocessing][pre]
@@ -13,13 +14,14 @@
 
 
 [home]: https://github.com/myproject/wiki/Home
-[install]: https://github.com/myproject/wiki/Technical-documentation
-[quickstart]: https://github.com/myproject/wiki/User-manual
-[misc]: https://github.com/myproject/wiki/Home
-[analysis]: https://github.com/myproject/wiki/Home
-[ibi]: https://github.com/myproject/wiki/Home
-[pre]: https://github.com/myproject/wiki/Home
-[time]: https://github.com/myproject/wiki/Home
-[freq]: https://github.com/myproject/wiki/Home
-[nl]: https://github.com/myproject/wiki/Home
-[tf]: https://github.com/myproject/wiki/Home
+[install]: https://github.com/myproject/wiki/Install
+[quickstart]: https://github.com/myproject/wiki/Quick-Start
+[misc]: https://github.com/myproject/wiki/Misc
+[analysis]: https://github.com/myproject/wiki/HRV-Analysis-and-Preprocessing
+[ibi]: https://github.com/myproject/wiki/IBI-Extraction
+[pre]: https://github.com/myproject/wiki/Preprocessing
+[time]: https://github.com/myproject/wiki/Time
+[freq]: https://github.com/myproject/wiki/Freq
+[nl]: https://github.com/myproject/wiki/Nonlinear
+[tf]: https://github.com/myproject/wiki/Time-Freq
+[batch]: https://github.com/myproject/wiki/Batch-Processing
