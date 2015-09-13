@@ -14,15 +14,15 @@ Before ectopic intervals can be corrected they must first be detected or marked.
 
 Equation 2.2
 
-![equation](http://www.sciweavers.org/tex2img.php?eq=D%28n%29%20%3D%20%5Cfrac%7B%7Cx%28n%29-med%28x%29%7C%7D%7B1.483%20%5Ccdot%20med%28%7Cx%28n%29-med%28x%29%7C%29%7D%20%5Crightarrow%20%20%0Aif%20D%28n%29%20%3E%3D%20%5Ctau%2C%20then%20%5C%20not%20%5C%20ectopic%3B%20%5C%20else%20%5C%20ectopic%7D&bc=White&fc=Black&im=png&fs=12&ff=arev&edit=0)
+![]()
 
 ## Ectopic Interval Correction
 
 Four correction techniques are described to replace ectopic intervals found during the detection process. The first technique is to simply remove any ectopic intervals found. Simple ectopic interval removal has been shown to be as effective as other replacement methods [11]. Another method replaces any ectopic interval with the mean value of w neighboring IBI intervals centered on the ectopic interval using Equation(2.3) . Similarly, the median method replaces ectopic intervals with the median value of w neighboring IBI intervals centered on the ectopic interval using Equation (2.4) [5]. Lastly, cubic spline replacement replaces ectopic intervals using cubic spline interpolation.
 
-Equation: (2.3) ![](http://www.sciweavers.org/tex2img.php?eq=ibi%27%28n%29%20%3D%20mean%28ibi%28n%2Bm%29%29%5C%20%2C%20%5C%20where%20%5C%20%7Cm%7C%20%5Cleq%20%20%5Cfrac%7Bw-1%7D%7B2%7D%20&bc=White&fc=Black&im=png&fs=12&ff=arev&edit=0)
+Equation: (2.3) ![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/equations/eq_2_3.png)
 
-Equation (2.4) ![](http://www.sciweavers.org/tex2img.php?eq=ibi%27%28n%29%20%3D%20med%28ibi%28n%2Bm%29%29%5C%20%2C%20%5C%20where%20%5C%20%7Cm%7C%20%5Cleq%20%20%5Cfrac%7Bw-1%7D%7B2%7D%20&bc=White&fc=Black&im=png&fs=12&ff=arev&edit=0)
+Equation (2.4) ![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/equations/eq_2_4.png)
 
 ## IBI Detrending
 
