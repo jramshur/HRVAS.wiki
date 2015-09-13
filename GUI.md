@@ -2,25 +2,35 @@
 
 This sections is intended to show various aspects of the graphical user interface (GUI). More detailed descriptions will come soon.
 
-## Poincare
+## Time Domain
 
-![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/main-Poincare2.png)
+![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/main-Time.png)
 
-## Nonlinear
-
-![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/main-NL_2.png)
-
-## Time-Frequency (spectrogram)
-
-![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/main-TF_2.png)
+![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/module_time.png)
 
 ## Frequency Domain
 
 ![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/main-Freq.png)
 
-## Time Domain
+![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/module_freq.png)
 
-![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/main-Time.png)
+## Poincare
+
+![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/main-Poincare2.png)
+
+![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/module_poincare.png)
+
+## Nonlinear
+
+![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/main-NL_2.png)
+
+![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/module_nl.png)
+
+## Time-Frequency (spectrogram)
+
+![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/main-TF_2.png)
+
+![](https://raw.githubusercontent.com/wiki/jramshur/HRVAS/images/module_tf.png)
 
 ## Time-Frequency (LFHF ratios)
 
