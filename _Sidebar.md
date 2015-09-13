@@ -2,7 +2,7 @@
 * [Home][home]
 * [Installation][install]
 * [Quick Start Guide][quickstart]
-* [Misc. Info][misc]
+* [Input-Output][io]
 * [Batch Processing][batch]
 * [HRV Analysis & Preprocessing][analysis]
   * [IBI Extraction][ibi]
@@ -16,7 +16,7 @@
 [home]: https://github.com/jramshur/HRVAS/wiki/Home
 [install]: https://github.com/jramshur/HRVAS/wiki/Install
 [quickstart]: https://github.com/jramshur/HRVAS/wiki/Quick-Start
-[misc]: https://github.com/jramshur/HRVAS/wiki/Misc
+[io]: https://github.com/jramshur/HRVAS/wiki/Input-Output
 [analysis]: https://github.com/jramshur/HRVAS/wiki/HRV-Analysis-and-Preprocessing
 [ibi]: https://github.com/jramshur/HRVAS/wiki/IBI-Extraction
 [pre]: https://github.com/jramshur/HRVAS/wiki/Preprocessing
