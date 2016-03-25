@@ -15,10 +15,11 @@ Below are instructions for the two installation types available for HRVAS. Type 
 2.  Unzip the HRVAS_v1.0.1.zip package. Run HRVAS.exe to open the user interface.
 
 
+## Type 2: Using MATLAB
 
-## MATLAB Toolbox Dependencies:
+### MATLAB Dependencies:
 
-Below are a list of dependencies that must be present and/or installed before using HRVAS.
+Below are a list of dependencies that must be present and/or installed before using HRVAS in MATLAB.
 
 **Software Dependencies:** Software needed to run HRVAS 
 
