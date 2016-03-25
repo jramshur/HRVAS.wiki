@@ -11,8 +11,9 @@ Below are instructions for the two installation types available for HRVAS. Type 
 *[Note] Older versions probably work as long as it’s not too old. If you have MATLAB installed you likely already have the MCR installed.*
 
 ### How to Install
-1. Install the MATLAB Compiler Runtime (MCR). Download and run MCRInstaller.exe. MCR is needed to allow HRVAS to run outside of the MATLAB environment.
-2.  Unzip the HRVAS_v1.0.1.zip package. Run HRVAS.exe to open the user interface.
+1. Download the MCRInstaller.exe and HRVAS_v1.0.1.zip files from Sourceforge site: [https://sourceforge.net/projects/hrvas/files/Standalone Application/](https://sourceforge.net/projects/hrvas/files/Standalone%20Application/)
+2. Install the MATLAB Compiler Runtime (MCR). Download and run MCRInstaller.exe. MCR is needed to allow HRVAS to run outside of the MATLAB environment.
+3. Unzip the HRVAS_v1.0.1.zip package. Run HRVAS.exe to open the user interface.
 
 
 ## Type 2: Using MATLAB
